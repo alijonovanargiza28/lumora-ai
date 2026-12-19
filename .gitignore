@@ -40,3 +40,6 @@ test-images/
 *.csv
 *.xlsx
 *.docx
+
+# Synthetic, reviewed test fixture (no user documents)
+!tests/fixtures/fictional-factory.pdf

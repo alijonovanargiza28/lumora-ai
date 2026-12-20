@@ -36,6 +36,14 @@ Screenshots and uploaded documents are excluded pending privacy and rights revie
 
 `frontend/` Next.js workspace; `app/` FastAPI, chat and document processing; `tests/` automated tests; `docker-compose.yml` local supporting services; `PROGRESS.md` and `ARCHITECTURE.md` contain historical development notes that may need reconciliation with current code.
 
+## Verification (20 December 2026)
+
+A clean frontend install from the lockfile and production build passed. Four Python tests covering citations, document extraction and conversation titles passed. This limited test run does not validate live model inference, retrieval quality, data isolation against a running database, or production security. KaTeX was updated to address an npm advisory; the frontend production dependency audit reported zero known advisories on that date. This does not cover Python dependencies or substitute for a security audit.
+
+## License and third-party models
+
+No open-source license has been selected for this repository. Qwen and BGE-M3 are downloaded separately and have their own terms; model files are not included.
+
 ## Limitations
 
 Local prototype only. Authentication and document security have not been independently audited for production. No implemented hybrid retrieval or reranking is claimed. Source-to-claim verification, durable processing and production deployment are not established. Never expose development services publicly or upload sensitive documents without an appropriate security review.
